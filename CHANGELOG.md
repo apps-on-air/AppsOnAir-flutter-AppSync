@@ -1,3 +1,17 @@
+## 1.2.2
+
+* Android native SDK dependency upgraded to 1.3.1 (fixes update/maintenance screen opening in a separate task on Flutter apps, causing duplicate entries in the Recents screen)
+
+## 1.2.1
+
+* Raised minimum iOS deployment target to 15.0.
+
+## 1.2.0
+
+* Native core SDK dependency upgrade (breaking changes in core)
+* Updated minimum Dart SDK requirement to 3.13.7 (security patch)
+* Documentation updated
+
 ## 1.1.1
 
 * iOS dependency version upgrade
