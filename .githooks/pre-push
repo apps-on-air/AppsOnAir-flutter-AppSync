@@ -12,7 +12,7 @@ dart format --output=none --set-exit-if-changed .
 echo "  ✓ formatting OK"
 
 echo "→ flutter analyze..."
-flutter analyze --no-pub --no-fatal-infos
+flutter analyze --no-pub
 echo "  ✓ analyze OK"
 
 echo "→ flutter test..."
